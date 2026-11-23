@@ -49,7 +49,7 @@ Pick one:
 **Windows installer (recommended)**
 1. Download `CK_OCRmyPDF_Setup_<version>_x64.exe` from the [latest release](../../releases/latest).
 2. Run it. It asks for administrator rights because it installs for all users and can add the `ocrmypdf` command to PATH (optional tick box).
-3. Start **CK OCRmyPDF** from the Start menu.
+3. Start **CK OCRmyPDF** from the Start menu, or right-click a PDF or image and choose **CK Utilities > OCR with CK OCRmyPDF** (optional tick box in the installer; on Windows 11 it is under *Show more options*).
 
 **Microsoft Store**
 Search for "CK OCRmyPDF" in the Microsoft Store (link: `<Store URL once published>`).
