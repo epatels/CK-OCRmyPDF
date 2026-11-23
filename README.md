@@ -27,6 +27,7 @@ It is a graphical wrapper for the open-source [OCRmyPDF](https://github.com/ocrm
 ## Features
 - **Drag and drop batches:** PDFs, images (PNG, JPEG, TIFF, BMP, GIF, WebP, JPEG 2000, HEIC/HEIF) or whole folders.
 - **Works offline.** Your files stay on your PC by default.
+- **Update notice.** The Setup.exe version shows a message when a new release is published on GitHub (one small version check at start-up; can be switched off under *About & tools*). The Store version is updated by the Store.
 - **More than 100 languages** plus script models (Latin, Arabic, Devanagari and others), best-quality Tesseract models included.
 - **All OCRmyPDF options** in a searchable window, each with its command-line flag and explanation. Beginners press Start; experts tune everything.
 - **Cleaner scans:** deskew, rotate, remove background; **PDF/A** output; three optimization levels.
@@ -48,18 +49,18 @@ Pick one:
 
 **Windows installer (recommended)**
 1. Download `CK_OCRmyPDF_Setup_<version>_x64.exe` from the [latest release](../../releases/latest).
-2. Run it. It asks for administrator rights because it installs for all users and can add the `ocrmypdf` command to PATH (optional tick box).
+2. Run it and choose **Install for all users** (needs administrator rights) or **Install for me only** (no administrator needed). It can also add the `ocrmypdf` command to PATH (optional tick box). Silent installs: add `/ALLUSERS` or `/CURRENTUSER`.
 3. Start **CK OCRmyPDF** from the Start menu, or right-click a PDF or image and choose **CK Utilities > OCR with CK OCRmyPDF** (optional tick box in the installer; on Windows 11 it is under *Show more options*).
 
 **Microsoft Store**
-Search for "CK OCRmyPDF" in the Microsoft Store (link: `<Store URL once published>`).
+[Get CK OCRmyPDF from the Microsoft Store](https://apps.microsoft.com/detail/9PLS5GFJXD7Q) (Store ID 9PLS5GFJXD7Q), or search for "CK OCRmyPDF" in the Store app.
 
 > The installer is large (over 1 GB) because all best-quality language models are inside. Nothing is downloaded after installation.
 
 **Windows SmartScreen:** if Windows shows "Windows protected your PC", the installer is not yet signed with a code-signing certificate that Windows already trusts. Check the SHA-256 (below), then choose *More info > Run anyway*.
 
 ### Check your download
-Every release lists a SHA-256 for each file. In PowerShell:
+GitHub shows a SHA-256 next to each file on the release page. In PowerShell:
 ```powershell
 Get-FileHash .\CK_OCRmyPDF_Setup_<version>_x64.exe -Algorithm SHA256
 ```
@@ -95,7 +96,7 @@ The window's "Command line equivalent" box shows the exact command for whatever 
 Optional extras: `unpaper` (the `--clean` options) and `jbig2enc` (JBIG2 compression) are included only in builds where they were added. The **About & tools** page shows what is present.
 
 ## Privacy
-No account, no ads, no telemetry; the app never checks for updates or downloads anything. Details in [PRIVACY.md](PRIVACY.md).
+No account, no ads, no telemetry. The only connection the app makes by itself is the optional update check against GitHub (Setup.exe version; sends no personal data and can be turned off). Details in [PRIVACY.md](PRIVACY.md).
 
 ## Licenses and source code
 - CK OCRmyPDF's own code is under the [MIT License](LICENSE). Only compiled releases are published in this repository.

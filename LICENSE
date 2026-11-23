@@ -1,0 +1,45 @@
+CK OCRmyPDF
+Copyright (c) 2026 epatels
+
+This license covers only the code written for CK OCRmyPDF: the graphical
+interface (ocrmypdf-gui), the launcher, the Google Cloud Vision plugin and the
+packaging scripts. It does NOT cover the third-party software that is shipped
+together with them. Each of those components keeps its own license; see
+THIRD_PARTY_NOTICES.md and the "licenses" folder of the installed app.
+
+-------------------------------------------------------------------------------
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-------------------------------------------------------------------------------
+
+Combined distribution
+The installers (Setup.exe and the MSIX package) combine the code above with
+software under the GNU GPL, AGPL, LGPL, the Mozilla Public License 2.0, the
+Apache License 2.0 and other licenses. Those components are separate works.
+Where a component's license requires it (for example the GPL, AGPL and LGPL
+programs), you receive that component under its own license, including the
+right to obtain its source code (see "Source code offer" in
+THIRD_PARTY_NOTICES.md). Nothing in this file restricts the rights those
+licenses give you.
+
+Trademarks
+OCRmyPDF, Tesseract, Ghostscript, Google Cloud, Windows and Microsoft Store are
+trademarks of their respective owners. CK OCRmyPDF is an independent product and
+is not affiliated with or endorsed by them.
