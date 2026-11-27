@@ -27,7 +27,7 @@ It is a graphical wrapper for the open-source [OCRmyPDF](https://github.com/ocrm
 ## Features
 - **Drag and drop batches:** PDFs, images (PNG, JPEG, TIFF, BMP, GIF, WebP, JPEG 2000, HEIC/HEIF) or whole folders.
 - **Works offline.** Your files stay on your PC by default.
-- **Update notice.** The Setup.exe version shows a message when a new release is published on GitHub (one small version check at start-up; can be switched off under *About & tools*). The Store version is updated by the Store.
+- **Update notice.** The Setup.exe version shows a message when a new release is published on GitHub (one small version check at start-up; can be switched off under *About & tools*). One click on *Download and install* fetches the installer, checks its SHA-256 and updates the app. The Store version is updated by the Store.
 - **More than 100 languages** plus script models (Latin, Arabic, Devanagari and others), best-quality Tesseract models included.
 - **All OCRmyPDF options** in a searchable window, each with its command-line flag and explanation. Beginners press Start; experts tune everything.
 - **Cleaner scans:** deskew, rotate, remove background; **PDF/A** output; three optimization levels.
@@ -55,7 +55,7 @@ Pick one:
 **Microsoft Store**
 [Get CK OCRmyPDF from the Microsoft Store](https://apps.microsoft.com/detail/9PLS5GFJXD7Q) (Store ID 9PLS5GFJXD7Q), or search for "CK OCRmyPDF" in the Store app.
 
-> The installer is large (over 1 GB) because all best-quality language models are inside. Nothing is downloaded after installation.
+> The installer is large (over 1 GB) because all best-quality language models and fonts for every script are inside. Nothing is downloaded after installation unless you ask for it with the *Download and install* button for an update.
 
 **Windows SmartScreen:** if Windows shows "Windows protected your PC", the installer is not yet signed with a code-signing certificate that Windows already trusts. Check the SHA-256 (below), then choose *More info > Run anyway*.
 
